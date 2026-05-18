@@ -12,7 +12,7 @@ class Pocket < Formula
   end
 
   test do
-    assert_match "A dead-simple file clipboard for your terminal",
+    assert_match "pocket is a file-based clipboard for your terminal",
                  shell_output("#{bin}/pocket --help")
   end
 end
